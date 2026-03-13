@@ -2,7 +2,6 @@ const Header = () => {
     return (
         <div className="flex justify-between items-center p-2 lg:p-3 lg:border-b border-b-slate-300">
 
-            {/* Left - Logo / Hamburger */}
             <div className="flex-shrink-0 flex items-center gap-3">
                 <div className="lg:hidden text-xl">
                     <i className="cursor-pointer ri-menu-line"></i>
@@ -18,7 +17,6 @@ const Header = () => {
                 </div>
             </div>
 
-            {/* Center - Search Input (desktop only) */}
             <div className="flex-1 mx-4 lg:mx-8 hidden lg:block">
                 <div className="relative">
                     <input
@@ -30,7 +28,6 @@ const Header = () => {
                 </div>
             </div>
 
-            {/* Right - Icons */}
             <div className="flex-shrink-0">
                 <div className="flex gap-4 text-xl items-center">
                     <div className="lg:hidden">
